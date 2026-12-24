@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Digitador Humano",
+  "description": "Digitação letra por letra em campos editáveis de páginas web, com velocidade ajustável.",
+  "version": "2.0.0",
+  "author": "Hallef Lucas",
+  "permissions": ["activeTab", "scripting", "storage", "contextMenus"],
+  "icons": {"16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png"},
+  "action": {"default_title": "Digitador Humano", "default_popup": "popup.html", "default_icon": {"16": "icons/16.png", "48": "icons/48.png"}},
+  "background": {"service_worker": "background.js"},
+  "commands": {
+    "start": {"suggested_key": {"default": "Alt+Shift+Y"}, "description": "Iniciar digitação"},
+    "pause": {"suggested_key": {"default": "Alt+Shift+P"}, "description": "Pausar ou continuar"},
+    "stop": {"suggested_key": {"default": "Alt+Shift+X"}, "description": "Parar digitação"}
+  }
+}
